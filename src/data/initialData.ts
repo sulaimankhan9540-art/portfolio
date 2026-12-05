@@ -3,6 +3,7 @@ import profilePic from "../assets/photo-1.png";
 import cert2Img from '../assets/cert-2.png';
 import cert3Img from '../assets/cert-3.jpeg';
 import cert4Img from '../assets/cert-4.jpg';
+import cert5Img from '../assets/cert-5.jpg';
 import waterTapImg from '../assets/water-tap-mockup.png';
 import universalThumbImg from '../assets/universal-thumb.jpeg';
 import solarThumbImg from '../assets/solar-thumb.jpeg';
@@ -131,6 +132,17 @@ export const initialPortfolioData: PortfolioData = {
       credentialId: "",
       description: "Certificate of Appreciation for actively participating in the International Panel discussion on 'AI in Education' organized by AICP-IST in collaboration with the University of Leeds, UK.",
       file: cert4Img,
+      url: "",
+    },
+    {
+      id: "cert-5",
+      title: "Beyond the Degree",
+      organization: "RIS (Resources and Industrial Solutions) in collaboration with CDC & UETP",
+      date: "2026-11-26",
+      category: "Professional Development",
+      credentialId: "",
+      description: "Certificate of Participation for actively participating in 'Beyond the Degree', organized by RIS (Resources and Industrial Solutions) in collaboration with Career Development Center (CDC) and UET Peshawar.",
+      file: cert5Img,
       url: "",
     }
   ],
