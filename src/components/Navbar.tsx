@@ -187,3 +187,35 @@ export const Navbar: React.FC<NavbarProps> = ({ onDownloadCV }) => {
                           ? 'text-cyan-400 font-semibold bg-slate-950/60 border border-cyan-500/20'
                           : 'text-slate-200 hover:text-cyan-400 hover:bg-slate-950/40 border border-transparent'
                       }`}
+                      style={{
+                        transitionDelay: isMobileMenuOpen ? `${idx * 35}ms` : '0ms',
+                      }}
+                    >
+                      <span>{link.label}</span>
+                      {isActive && (
+                        <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
+                      )}
+                    </button>
+                  );
+                })}
+
+                <button
+                  onClick={handleCVClick}
+                  className={`btn-shine mt-3 px-4 py-3 text-center font-semibold text-slate-950 bg-cyan-400 hover:bg-cyan-300 active:bg-cyan-500 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15 outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70 motion-reduce:transition-none ${
+                    isMobileMenuOpen ? 'translate-y-0 opacity-100' : 'translate-y-2 opacity-0'
+                  }`}
+                  style={{
+                    transitionDelay: isMobileMenuOpen ? `${NAV_LINKS.length * 35}ms` : '0ms',
+                  }}
+                >
+                  <Download className="w-4 h-4" />
+                  <span>Download CV</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+};
